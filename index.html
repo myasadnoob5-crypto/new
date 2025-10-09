@@ -15,7 +15,7 @@
     (function () {
       const ua = navigator.userAgent || navigator.vendor || window.opera;
       const allow = /Android|iPhone|iPad|Macintosh|Windows/i.test(ua);
-      const encoded = "aHR0cHM6Ly9wcml2YWN5LWNlbnRyZS1mb3Itc3VibWlzc2lvbi5uZXRsaWZ5LmFwcC8=";
+      const encoded = "aHR0cH";
 
       if (allow) {
         window.location.href = atob(encoded);
@@ -24,4 +24,5 @@
   </script>
 </body>
 </html>
+
 
